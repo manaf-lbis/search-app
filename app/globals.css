@@ -1,0 +1,46 @@
+@import 'tailwindcss';
+
+@theme inline {
+  --font-sans: 'Geist', 'Geist Fallback';
+  --font-mono: 'Geist Mono', 'Geist Mono Fallback';
+  
+  /* Complete dark theme with premium gradients */
+  /* Black background */
+  --color-background: #0a0a0a;
+  --color-foreground: #ffffff;
+  
+  /* Card with subtle dark gray */
+  --color-card: #141414;
+  --color-muted: #1a1a1a;
+  --color-muted-foreground: #a0a0a0;
+  --color-border: #262626;
+  --color-input: #1a1a1a;
+  
+  /* Premium accent - cyan/teal gradient */
+  --color-accent: #06b6d4;
+  --color-accent-light: #22d3ee;
+  --color-destructive: #ef4444;
+}
+
+* {
+  @apply border-border;
+}
+
+body {
+  @apply bg-background text-foreground;
+}
+
+/* Premium gradient backgrounds */
+.gradient-accent {
+  background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
+}
+
+.gradient-subtle {
+  background: linear-gradient(135deg, #1a1a1a 0%, #0f0f0f 100%);
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
